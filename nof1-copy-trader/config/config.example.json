@@ -1,0 +1,21 @@
+{
+  "target_wallet": "PASTE_TOP_TRADER_WALLET_ADDRESS_HERE",
+  "your_wallet_address": "YOUR_WALLET_ADDRESS_HERE",
+  "your_private_key": "YOUR_PRIVATE_KEY_HERE",
+  "api_url": "https://api.hyperliquid.xyz",
+  "testnet": false,
+  "poll_interval_seconds": 10,
+  "copy_settings": {
+    "enabled": true,
+    "dry_run": true,
+    "position_size_multiplier": 1.0,
+    "max_leverage": 20,
+    "copy_leverage": true,
+    "min_position_size_usd": 10
+  },
+  "safety_settings": {
+    "max_position_size_usd": 1000,
+    "max_total_exposure_usd": 5000,
+    "stop_loss_percentage": 10
+  }
+}
